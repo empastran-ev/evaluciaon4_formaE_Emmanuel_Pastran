@@ -64,7 +64,6 @@ def agregar_pelicula(lista_peliculas):
 
 def buscar_pelicula(lista_peliculas, titulo_buscar):
     for i in range(len(lista_peliculas)):
-        # Coincidencia exacta según el enunciado
         if lista_peliculas[i]["titulo"] == titulo_buscar:
             return i
     return -1
@@ -79,7 +78,6 @@ def eliminar_pelicula(lista_peliculas):
         pelicula_eliminada = lista_peliculas.pop(posicion)
         print(f"¡La película '{pelicula_eliminada['titulo']}' fue eliminada exitosamente!")
     else:
-        # Mensaje formateado exactamente como lo pide la pauta (con comillas simples visibles)
         print(f"La película '{titulo_eliminar}' no se encuentra registrada.")
 
 
